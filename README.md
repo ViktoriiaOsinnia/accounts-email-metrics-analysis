@@ -19,5 +19,6 @@ SQL data modeling and BI reporting project tracking account creation trends and 
 ### 📁 Repository Structure
 ```text
 accounts-email-metrics-analysis/
-├── README.md        # Project overview, SQL architecture & BI dashboard link
-└── queries.sql      # Production BigQuery SQL query (CTEs, UNION ALL, window functions)
+├── README.md        # Project overview, SQL architecture & BI dashboard preview
+├── queries.sql      # Production BigQuery SQL query (CTEs, UNION ALL, window functions)
+└── dashboard.png    # Looker Studio dashboard snapshot
